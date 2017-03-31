@@ -14,3 +14,7 @@ Even though the source code is mainly elsewhere we will coordinate the different
 ### Containers
 
 ### Monitoring
+
+### Use Cases/Features/Requirements
+
+[Use Cases](https://github.com/unxs0/adhoc-rancher/wiki/Home/)
