@@ -17,4 +17,4 @@ Even though the source code is mainly elsewhere we will coordinate the different
 
 ### Use Cases/Features/Requirements
 
-[Use Cases](https://github.com/unxs0/adhoc-rancher/wiki/Home/)
+[Use Cases](https://github.com/unxs0/adhoc-rancher/wiki/Use-Cases)
