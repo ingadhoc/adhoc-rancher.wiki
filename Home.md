@@ -1,6 +1,6 @@
 ## Overview an Status
 
-Odoo SaaS via Rancher/Docker: March 2 Beta Release Date
+Odoo SaaS via Rancher/Docker: May 2 Beta Release Date
 
 Will provide test beta production capacity via Rancher GUI.
 
